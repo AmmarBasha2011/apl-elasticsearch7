@@ -1,0 +1,20 @@
+{
+  "name": "elasticsearch7",
+  "package": "elasticsearch7",
+  "version": "1.0.0",
+  "title": "مكتبة elasticsearch7 — مكتبة elasticsearch7 للغة APL للغة APL",
+  "description": "مكتبة elasticsearch7 للغة APL. كلمات عربية للغة APL تلف حزمة elasticsearch7.",
+  "entry": "elasticsearch7_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elasticsearch7"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elasticsearch7"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elasticsearch7"
+}
