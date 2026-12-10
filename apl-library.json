@@ -3,7 +3,7 @@
  "package": "elasticsearch7",
  "version": "1.0.0",
  "title": "مكتبة elasticsearch7 للغة APL",
- "description": "مكتبة elasticsearch7 للغة APL. كلمات عربية للغة APL تلف حزمة elasticsearch7.",
+ "description": "الاستعلام من Elasticsearch بأسماء عربية: الاتصال بالعقد وإدارتها وإغلاقها.",
  "entry": "elasticsearch7_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
